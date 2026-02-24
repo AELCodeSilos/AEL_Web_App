@@ -1,6 +1,10 @@
 import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
+import "./App.css";
 import Home from "./pages/Home";
 import Studio from "./pages/Studio";
+import Articles from "./pages/Articles";
+import Contact from "./pages/Contact";
+import About from "./pages/About";
 
 function NotFound() {
   return (
@@ -14,16 +18,26 @@ function NotFound() {
 export default function App() {
   return (
     <BrowserRouter>
-      <header style={{ padding: "1rem 2rem", borderBottom: "1px solid #ddd" }}>
-        <nav style={{ display: "flex", gap: "1rem" }}>
-          <Link to="/">Home</Link>
-          <Link to="/studio">Studio</Link>
+      <header>
+        <nav>
+          <div className="nav-left">
+            <Link to="/">Home</Link>
+            <Link to="/Articles">Articles</Link>
+            <Link to="/Contact">Contact Us</Link>
+            <Link to="/About">About Us</Link>
+          </div>
+          <div className="nav-right">
+            <Link to="/Studio" className="studio-btn">AEL Robotics Studio</Link>
+          </div>
         </nav>
       </header>
 
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/studio" element={<Studio />} />
+        <Route path="/Studio" element={<Studio />} />
+        <Route path="/Articles" element={<Articles />} />
+        <Route path="/Contact" element={<Contact />} />
+        <Route path="/About" element={<About />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>

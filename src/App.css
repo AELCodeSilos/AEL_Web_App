@@ -1,42 +1,48 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+/* ==============================================
+   NAVIGATION BAR STYLES
+   Controls the top header/nav across all pages
+   ============================================== */
+
+header {
+  background: #221839; /* Dark purple background */
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #ddd;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* Navigation layout: Home on left, Studio on right */
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+header nav .nav-left {
+  display: flex;
+  gap: 1rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+header nav .nav-right a {
+  color : #221839;
+  margin-left: auto;
 }
 
-.card {
-  padding: 2em;
+/* All navigation links */
+header nav a {
+  color: #ffde59; /* Yellow text */
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: background-color 0.2s;
 }
 
-.read-the-docs {
-  color: #888;
+/* Navigation link hover effect */
+header nav a:hover {
+  background: rgba(255, 222, 89, 0.1); /* Light yellow background on hover */
+}
+
+/* Special styling for Studio button */
+.studio-btn {
+  background: #ffde59 !important;
+  border: 1px solid rgba(255, 222, 89, 0.3);
 }
