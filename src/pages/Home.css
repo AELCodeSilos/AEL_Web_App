@@ -1,0 +1,139 @@
+/* ==============================================
+   CSS VARIABLES (DESIGN TOKENS)
+   Define colors once, use everywhere
+   ============================================== */
+:root {
+  --text-dark: #221839;        /* Main text color (dark purple) */
+  --text-light: #ffde59;       /* Light text color (yellow) */
+  --bg-dark: #221839;          /* Dark background (purple) */
+  --bg-light: #ffffff;         /* Light background (white) */
+  --panel-dark: #121933;       /* Dark panel background */
+  --border: #2a355f;           /* Border color */
+}
+
+/* ==============================================
+   HOME PAGE LAYOUT
+   Main container for the entire home page
+   ============================================== */
+.home {
+  background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-light) 100%);
+  color: var(--text-dark);
+  min-height: calc(100vh - 64px); /* Full height minus nav bar */
+  padding: 2rem;
+}
+
+/* ==============================================
+   HERO SECTION (TOP OF PAGE)
+   The main headline and call-to-action area
+   ============================================== */
+.hero {
+  max-width: 820px;           /* Don't make hero too wide */
+  margin: 1rem auto 2rem;     /* Center with spacing */
+}
+
+/* Small label above main heading */
+.eyebrow {
+  color: var(--text-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;      /* Slightly spaced letters */
+  font-size: 0.8rem;
+}
+
+/* Main page heading */
+h1 {
+  font-size: 2.2rem;
+  margin: 0.4rem 0 0.8rem;
+}
+
+/* Subtitle under main heading */
+.subtitle {
+  color: var(--text-dark);
+  font-size: 1.05rem;
+  line-height: 1.6;           /* More readable line spacing */
+}
+
+/* Container for action buttons */
+.hero-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;             /* Wrap buttons on small screens */
+}
+
+/* ==============================================
+   BUTTONS
+   Reusable button styles
+   ============================================== */
+.btn {
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Primary button (main action) */
+.btn-primary {
+  background: var(--bg-dark);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  background: var(--bg-dark);
+  opacity: 0.9;               /* Slight fade on hover */
+}
+
+/* Secondary button (less important action) */
+.btn-secondary {
+  border: 1px solid var(--border);
+  color: var(--text-light);
+  background: var(--bg-dark);
+}
+
+/* ==============================================
+   CONTENT SECTIONS
+   Mission, Focus Areas, Vision, Contact
+   ============================================== */
+.section {
+  max-width: 980px;
+  margin: 0 auto 2rem;        /* Center sections with bottom spacing */
+  padding: 1rem 0;
+}
+
+.section h2 {
+  margin-bottom: 0.6rem;
+  color: var(--text-dark);
+}
+
+.section p {
+  color: var(--text-dark);
+  line-height: 1.65;          /* Comfortable reading */
+}
+
+/* ==============================================
+   CARDS GRID (FOCUS AREAS)
+   Three-column layout for feature cards
+   ============================================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Responsive columns */
+  gap: 0.9rem;
+  margin-top: 0.8rem;
+}
+
+/* Individual feature card */
+.card {
+  background: var(--panel-dark);  /* Dark background */
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  color: var(--text-light);      /* Yellow text on dark background */
+}
+
+.card h3 {
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  color: var(--text-light);
+}
